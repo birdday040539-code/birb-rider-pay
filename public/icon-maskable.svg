@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <!-- Full bleed dark canvas for Android maskable cropping -->
+  <rect width="512" height="512" fill="#07090B" />
+  <defs>
+    <linearGradient id="goldGradM" x1="140" y1="120" x2="372" y2="392" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F6D365" />
+      <stop offset="55%" stop-color="#D4AF37" />
+      <stop offset="100%" stop-color="#9E7B1C" />
+    </linearGradient>
+    <linearGradient id="emeraldGradM" x1="160" y1="180" x2="350" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#34D399" />
+      <stop offset="100%" stop-color="#059669" />
+    </linearGradient>
+  </defs>
+  <!-- Scaled safely inside 70% central zone (15% padding all around) -->
+  <g transform="translate(76.8, 76.8) scale(0.7)">
+    <path d="M116 168C116 132 145 104 181 104H344C373 104 396 127 396 156V258C396 336 332 396 256 416C180 396 116 336 116 258V168Z" fill="#101418" stroke="url(#goldGradM)" stroke-width="12" />
+    <path d="M158 188L298 148L244 220H346L196 352L224 258H158V188Z" fill="url(#emeraldGradM)" />
+    <path d="M158 172L322 126L302 152L158 192V172Z" fill="url(#goldGradM)" />
+    <rect x="316" y="302" width="38" height="38" rx="6" stroke="url(#goldGradM)" stroke-width="6" />
+    <rect x="328" y="314" width="14" height="14" rx="2" fill="#34D399" />
+  </g>
+</svg>

@@ -1,0 +1,6 @@
+{
+  "name": "BIRD RIDER PAY 0.2",
+  "description": "ระบบรับชำระเงิน PromptPay QR และแจ้งเตือนเงินเข้าแบบเรียลไทม์สำหรับไรเดอร์และร้านค้าบน Android (PWA)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
